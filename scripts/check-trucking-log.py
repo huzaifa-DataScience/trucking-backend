@@ -163,6 +163,8 @@ def replay_workbook():
         return
     import openpyxl
 
+import utils.transport
+import utils.session
     raw = openpyxl.load_workbook(path, data_only=False)
     calc = openpyxl.load_workbook(path, data_only=True)
 
